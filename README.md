@@ -1,5 +1,6 @@
 # API-Discovery-Pro
-A Burp Suite extension that automatically discovers API endpoints, organizes them by host, and generates OpenAPI (Swagger) documentation in real time.
+API Discovery Pro is a powerful Burp Suite extension designed to automatically discover, organize, and document API endpoints during Web application, Mobile application and API security assessments. Instead of manually tracking endpoints while testing, API Discovery Pro captures API traffic in real time, groups endpoints intelligently, and allows you to instantly generate a complete OpenAPI (Swagger) specification from the collected requests.
+Whether you're performing penetration testing, bug bounty hunting, API security assessments, or application reconnaissance, API Discovery Pro helps you save time and produce better documentation.
 
 ## Features
 
