@@ -63,28 +63,12 @@ Built for penetration testers, security researchers, and bug bounty hunters, API
 
 ## Screenshots
 
-*Add screenshots of the API Discovery Pro interface here.*
+<img width="1776" height="860" alt="image" src="https://github.com/user-attachments/assets/f5cd0937-9053-43e3-beab-ff7dc2db6828" />
+<img width="1910" height="792" alt="image" src="https://github.com/user-attachments/assets/b501238d-899d-44f2-acbf-20d788f71dad" />
+<img width="1903" height="877" alt="image" src="https://github.com/user-attachments/assets/e40cb432-496e-4bdd-be43-d6f07739b645" />
+<img width="1639" height="852" alt="image" src="https://github.com/user-attachments/assets/b0d1d408-b643-4f7b-81df-67b1d53b64d5" />
+<img width="1908" height="701" alt="image" src="https://github.com/user-attachments/assets/1bc03d23-4e50-410d-8249-7e22a323b875" />
 
-Recommended screenshots:
-- Dashboard
-- Endpoint Explorer
-- Advanced Filtering
-- Endpoint Details
-- OpenAPI Export
-- Settings
-
----
-
-## Installation
-
-### Requirements
-
-| Component | Requirement |
-|---|---|
-| Java | 21 or newer |
-| Burp Suite | Montoya API 2023.12.1 compatible release or newer |
-| Build Tool | Apache Maven |
-| Extension API | Burp Montoya API |
 
 ### Install from JAR
 
@@ -97,34 +81,6 @@ Recommended screenshots:
 7. Click **Next** or confirm the installation.
 8. Verify that the **API Discovery Pro** tab appears in Burp Suite.
 
-### Build from Source
-
-Clone the repository:
-
-```bash
-git clone https://github.com/mesbah-diu/api-discovery-pro.git
-cd api-discovery-pro
-```
-
-Build the extension using Java 21 and Maven:
-
-```bash
-JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64 \
-PATH=/usr/lib/jvm/java-21-openjdk-amd64/bin:$PATH \
-mvn -o clean package
-```
-
-The compiled extension will be available at:
-
-```text
-target/api-discovery-pro-2.0.0.jar
-```
-
-**Build Information:**
-- Jackson and SnakeYAML runtime dependencies are bundled through Maven Shade.
-- Burp Montoya API is configured as a `provided` dependency and is not included in the shaded JAR.
-
----
 
 ## Usage
 
