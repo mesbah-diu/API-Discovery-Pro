@@ -201,18 +201,6 @@ API Discovery Pro is designed with assessment data protection in mind.
 
 ---
 
-## Roadmap
-
-Potential areas for future development:
-
-- Enhanced API endpoint classification.
-- Improved request and response schema inference.
-- Additional authentication mechanism detection.
-- Advanced API relationship discovery.
-- Enhanced OpenAPI specification generation.
-- Further endpoint analysis and reporting capabilities.
-
----
 
 ## Contributing
 
